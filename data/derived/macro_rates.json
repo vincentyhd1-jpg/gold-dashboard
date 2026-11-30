@@ -2,12 +2,12 @@
   "schema_version": 0,
   "source": "derived_macro_rates",
   "freq": "daily",
-  "generated_at": "2026-11-28T23:28:10Z",
+  "generated_at": "2026-11-30T02:59:48Z",
   "date_field": "date",
   "coverage": {
     "first": "2016-01-01",
-    "last": "2026-11-28",
-    "count": 3985
+    "last": "2026-11-29",
+    "count": 3986
   },
   "derived_from": [
     {
@@ -42,21 +42,21 @@
     },
     {
       "source": "FRED",
-      "generated_at": "2026-11-28T23:28:06Z",
+      "generated_at": "2026-11-30T02:59:42Z",
       "coverage": {
         "first": "2016-01-01",
-        "last": "2026-11-28",
-        "count": 3985
+        "last": "2026-11-29",
+        "count": 3986
       },
       "envelope": true
     },
     {
       "source": "FRED",
-      "generated_at": "2026-11-28T23:28:06Z",
+      "generated_at": "2026-11-30T02:59:43Z",
       "coverage": {
         "first": "2016-01-01",
-        "last": "2026-11-28",
-        "count": 3985
+        "last": "2026-11-29",
+        "count": 3986
       },
       "envelope": true
     },
@@ -74,7 +74,7 @@
   "warnings": [],
   "info": [
     "ust_coverage=2016-01-04..2026-11-25 count=2725",
-    "fed_coverage=2016-01-01..2026-11-28 count=3985",
+    "fed_coverage=2016-01-01..2026-11-29 count=3986",
     "date_alignment=outer_join",
     "missing_values=null"
   ],
@@ -40338,6 +40338,12 @@
       },
       {
         "date": "2026-11-28",
+        "target_upper": 4.0,
+        "target_lower": 3.75,
+        "dff": null
+      },
+      {
+        "date": "2026-11-29",
         "target_upper": 4.0,
         "target_lower": 3.75,
         "dff": null
