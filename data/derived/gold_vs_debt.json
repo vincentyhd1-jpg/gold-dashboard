@@ -2,7 +2,7 @@
   "schema_version": 0,
   "source": "derived_global_gold_value_vs_us_debt",
   "freq": "weekly",
-  "generated_at": "2026-12-03T21:13:25Z",
+  "generated_at": "2026-12-04T10:50:54Z",
   "date_field": "date",
   "coverage": {
     "first": "2025-12-02",
@@ -22,11 +22,11 @@
     },
     {
       "source": "treasury_fiscal_data_debt_to_penny",
-      "generated_at": "2026-12-03T21:13:16Z",
+      "generated_at": "2026-12-04T10:50:46Z",
       "coverage": {
         "first": "1993-04-01",
-        "last": "2026-12-01",
-        "count": 8445
+        "last": "2026-12-02",
+        "count": 8446
       },
       "envelope": true
     }
