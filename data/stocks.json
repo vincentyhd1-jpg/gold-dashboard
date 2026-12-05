@@ -2,95 +2,17 @@
   "schema_version": 0,
   "source": "cme_gold_stocks",
   "freq": "daily",
-  "generated_at": "2026-12-03T21:13:14Z",
+  "generated_at": "2026-12-05T03:10:43Z",
   "date_field": "date",
   "coverage": {
-    "first": "2026-07-27",
-    "last": "2026-12-02",
+    "first": "2026-07-28",
+    "last": "2026-12-03",
     "count": 90
   },
   "derived_from": [],
   "warnings": [],
   "info": [],
   "data": [
-    {
-      "date": "2026-07-27",
-      "registered": 14756941,
-      "eligible": 12269239,
-      "total": 27026180,
-      "depositories": [
-        {
-          "name": "ASAHI DEPOSITORY LLC",
-          "registered": 1725473,
-          "eligible": 113286,
-          "total": 1838759,
-          "reg_adj": 0
-        },
-        {
-          "name": "BRINK'S, INC.",
-          "registered": 5621485,
-          "eligible": 1219574,
-          "total": 6841059,
-          "reg_adj": 0
-        },
-        {
-          "name": "DELAWARE DEPOSITORY",
-          "registered": 63924,
-          "eligible": 118089,
-          "total": 182013,
-          "reg_adj": 0
-        },
-        {
-          "name": "HSBC BANK, USA",
-          "registered": 1534977,
-          "eligible": 3968277,
-          "total": 5503254,
-          "reg_adj": 0
-        },
-        {
-          "name": "INTERNATIONAL DEPOSITORY SERVICES OF DELAWARE",
-          "registered": 65748,
-          "eligible": 1850,
-          "total": 67598,
-          "reg_adj": 0
-        },
-        {
-          "name": "JP MORGAN CHASE BANK NA",
-          "registered": 2551327,
-          "eligible": 5929640,
-          "total": 8480967,
-          "reg_adj": 0
-        },
-        {
-          "name": "LOOMIS INTERNATIONAL (US) LLC",
-          "registered": 532058,
-          "eligible": 120752,
-          "total": 652810,
-          "reg_adj": 0
-        },
-        {
-          "name": "MALCA-AMIT USA, LLC",
-          "registered": 1223887,
-          "eligible": 747,
-          "total": 1224634,
-          "reg_adj": 0
-        },
-        {
-          "name": "MANFRA, TORDELLA & BROOKES, LLC",
-          "registered": 1319301,
-          "eligible": 745611,
-          "total": 2064912,
-          "reg_adj": 0
-        },
-        {
-          "name": "STONEX PRECIOUS METALS LLC",
-          "registered": 118757,
-          "eligible": 51408,
-          "total": 170165,
-          "reg_adj": -96
-        }
-      ]
-    },
     {
       "date": "2026-07-28",
       "registered": 14747681,
@@ -7604,6 +7526,91 @@
           "eligible": 631716,
           "total": 1893233,
           "reg_adj": -9645
+        },
+        {
+          "name": "STONEX PRECIOUS METALS LLC",
+          "registered": 149229,
+          "eligible": 22923,
+          "total": 172152,
+          "reg_adj": 0
+        },
+        {
+          "name": "TEXAS PRECIOUS METALS, LLC",
+          "registered": 45701,
+          "eligible": 5015,
+          "total": 50716,
+          "reg_adj": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "registered": 13805201,
+      "eligible": 8533034,
+      "total": 22338236,
+      "depositories": [
+        {
+          "name": "ASAHI DEPOSITORY LLC",
+          "registered": 1672129,
+          "eligible": 212882,
+          "total": 1885011,
+          "reg_adj": 0
+        },
+        {
+          "name": "BRINK'S, INC.",
+          "registered": 5146626,
+          "eligible": 1541135,
+          "total": 6687761,
+          "reg_adj": 0
+        },
+        {
+          "name": "DELAWARE DEPOSITORY",
+          "registered": 59651,
+          "eligible": 118089,
+          "total": 177740,
+          "reg_adj": 0
+        },
+        {
+          "name": "HSBC BANK, USA",
+          "registered": 1413786,
+          "eligible": 3735992,
+          "total": 5149778,
+          "reg_adj": 40064
+        },
+        {
+          "name": "INTERNATIONAL DEPOSITORY SERVICES OF DELAWARE",
+          "registered": 98474,
+          "eligible": 835,
+          "total": 99309,
+          "reg_adj": 0
+        },
+        {
+          "name": "JP MORGAN CHASE BANK NA",
+          "registered": 1967249,
+          "eligible": 2024431,
+          "total": 3991680,
+          "reg_adj": 0
+        },
+        {
+          "name": "LOOMIS INTERNATIONAL (US) LLC",
+          "registered": 522384,
+          "eligible": 149981,
+          "total": 672365,
+          "reg_adj": -5980
+        },
+        {
+          "name": "MALCA-AMIT USA, LLC",
+          "registered": 1468448,
+          "eligible": 91059,
+          "total": 1559507,
+          "reg_adj": 0
+        },
+        {
+          "name": "MANFRA, TORDELLA & BROOKES, LLC",
+          "registered": 1261517,
+          "eligible": 630687,
+          "total": 1892204,
+          "reg_adj": 0
         },
         {
           "name": "STONEX PRECIOUS METALS LLC",
