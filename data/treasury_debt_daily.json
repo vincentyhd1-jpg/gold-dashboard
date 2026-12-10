@@ -2,17 +2,15 @@
   "schema_version": 0,
   "source": "treasury_fiscal_data_debt_to_penny",
   "freq": "daily",
-  "generated_at": "2026-12-09T06:14:09Z",
+  "generated_at": "2026-12-10T10:02:33Z",
   "date_field": "date",
   "coverage": {
     "first": "1993-04-01",
-    "last": "2026-12-07",
-    "count": 8449
+    "last": "2026-12-08",
+    "count": 8450
   },
   "derived_from": [],
-  "warnings": [
-    "2025-08-04: public+intragov 与 total 相差 10000000000.00 USD；该日 public/intragov 已置 null"
-  ],
+  "warnings": [],
   "info": [
     "endpoint=v2/accounting/od/debt_to_penny",
     "fields=record_date,tot_pub_debt_out_amt,debt_held_public_amt,intragov_hold_amt",
@@ -20,9 +18,9 @@
     "units_normalized=source_usd_divided_by_1e9",
     "identity=total_bn==public_bn+intragov_bn source_rounding_tolerance_usd=0.10",
     "source_frequency=daily_business_days_no_fill",
-    "total_coverage=1993-04-01..2026-12-07 count=8449",
-    "public_coverage=1997-09-30..2026-12-07 count=5490",
-    "intragov_coverage=1997-09-30..2026-12-07 count=5490"
+    "total_coverage=1993-04-01..2026-12-08 count=8450",
+    "public_coverage=1997-09-30..2026-12-08 count=5492",
+    "intragov_coverage=1997-09-30..2026-12-08 count=5492"
   ],
   "data": [
     {
@@ -48699,9 +48697,9 @@
     },
     {
       "date": "2025-08-04",
-      "total_bn": 36828.16479791431,
-      "public_bn": null,
-      "intragov_bn": null
+      "total_bn": 36838.16479791431,
+      "public_bn": 29523.30014853885,
+      "intragov_bn": 7314.86464937546
     },
     {
       "date": "2025-08-05",
@@ -50718,6 +50716,12 @@
       "total_bn": 40826.83925085376,
       "public_bn": 33054.15679091122,
       "intragov_bn": 7772.68245994254
+    },
+    {
+      "date": "2026-12-08",
+      "total_bn": 40826.50032954718,
+      "public_bn": 33040.06718682602,
+      "intragov_bn": 7786.43314272116
     }
   ]
 }
