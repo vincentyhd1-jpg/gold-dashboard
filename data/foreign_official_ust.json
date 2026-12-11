@@ -2,7 +2,7 @@
   "schema_version": 0,
   "source": "FRED",
   "freq": "monthly",
-  "generated_at": "2026-11-20T02:41:54Z",
+  "generated_at": "2026-12-11T11:12:45Z",
   "date_field": "date",
   "coverage": {
     "first": "2000-01-01",
@@ -10,7 +10,9 @@
     "count": 321
   },
   "derived_from": [],
-  "warnings": [],
+  "warnings": [
+    "最新观测滞后 101 天"
+  ],
   "info": [
     "source=FRED",
     "series_id=FORTREASPOS99990",

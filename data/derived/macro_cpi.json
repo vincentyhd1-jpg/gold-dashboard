@@ -2,39 +2,39 @@
   "schema_version": 0,
   "source": "derived_macro_cpi",
   "freq": "monthly",
-  "generated_at": "2026-11-11T01:30:51Z",
+  "generated_at": "2026-12-11T11:12:47Z",
   "date_field": "date",
   "coverage": {
     "first": "2016-01-01",
-    "last": "2026-10-01",
-    "count": 129
+    "last": "2026-11-01",
+    "count": 130
   },
   "derived_from": [
     {
       "source": "FRED",
-      "generated_at": "2026-11-11T01:30:48Z",
+      "generated_at": "2026-12-11T11:12:43Z",
       "coverage": {
         "first": "2016-01-01",
-        "last": "2026-10-01",
-        "count": 129
+        "last": "2026-11-01",
+        "count": 130
       },
       "envelope": true
     },
     {
       "source": "FRED",
-      "generated_at": "2026-11-11T01:30:48Z",
+      "generated_at": "2026-12-11T11:12:44Z",
       "coverage": {
         "first": "2016-01-01",
-        "last": "2026-10-01",
-        "count": 129
+        "last": "2026-11-01",
+        "count": 130
       },
       "envelope": true
     }
   ],
   "warnings": [],
   "info": [
-    "cpiaucsl_coverage=2016-01-01..2026-10-01 count=129",
-    "cpilfesl_coverage=2016-01-01..2026-10-01 count=129",
+    "cpiaucsl_coverage=2016-01-01..2026-11-01 count=130",
+    "cpilfesl_coverage=2016-01-01..2026-11-01 count=130",
     "date_alignment=outer_join",
     "missing_values=null",
     "yoy=exact_prior_year_month",
@@ -1202,10 +1202,19 @@
         "cpilfesl": 339.9,
         "cpilfesl_yoy": null,
         "published_at": null
+      },
+      {
+        "date": "2026-11-01",
+        "ref_period": "2026-11",
+        "cpiaucsl": 337.196,
+        "cpiaucsl_yoy": 0.03732507237058669,
+        "cpilfesl": 340.732,
+        "cpilfesl_yoy": 0.02926810112281486,
+        "published_at": null
       }
     ],
     "meta": {
-      "cpi_latest_ref_period": "2026-10",
+      "cpi_latest_ref_period": "2026-11",
       "cpi_latest_published_at": null,
       "cpi_release_date_available": false
     }

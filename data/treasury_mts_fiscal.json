@@ -2,12 +2,12 @@
   "schema_version": 0,
   "source": "treasury_fiscal_data_mts_table_9",
   "freq": "monthly",
-  "generated_at": "2026-11-13T02:11:34Z",
+  "generated_at": "2026-12-11T11:12:41Z",
   "date_field": "date",
   "coverage": {
     "first": "2015-03-31",
-    "last": "2026-10-31",
-    "count": 140
+    "last": "2026-11-30",
+    "count": 141
   },
   "derived_from": [],
   "warnings": [],
@@ -861,6 +861,12 @@
       "receipts_bn": 368.94011860277,
       "total_outlays_bn": 773.00366648036,
       "net_interest_bn": 103.07605630627
+    },
+    {
+      "date": "2026-11-30",
+      "receipts_bn": 357.09946724591,
+      "total_outlays_bn": 539.67716572283,
+      "net_interest_bn": 107.12290949687
     }
   ]
 }

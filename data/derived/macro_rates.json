@@ -2,7 +2,7 @@
   "schema_version": 0,
   "source": "derived_macro_rates",
   "freq": "daily",
-  "generated_at": "2026-12-10T10:02:41Z",
+  "generated_at": "2026-12-11T11:12:47Z",
   "date_field": "date",
   "coverage": {
     "first": "2016-01-01",
@@ -12,31 +12,31 @@
   "derived_from": [
     {
       "source": "FRED",
-      "generated_at": "2026-12-10T10:02:34Z",
+      "generated_at": "2026-12-11T11:12:41Z",
       "coverage": {
         "first": "2016-01-04",
-        "last": "2026-12-08",
-        "count": 2733
+        "last": "2026-12-09",
+        "count": 2734
       },
       "envelope": true
     },
     {
       "source": "FRED",
-      "generated_at": "2026-12-10T10:02:35Z",
+      "generated_at": "2026-12-11T11:12:42Z",
       "coverage": {
         "first": "2016-01-04",
-        "last": "2026-12-08",
-        "count": 2733
+        "last": "2026-12-09",
+        "count": 2734
       },
       "envelope": true
     },
     {
       "source": "FRED",
-      "generated_at": "2026-12-10T10:02:36Z",
+      "generated_at": "2026-12-11T11:12:42Z",
       "coverage": {
         "first": "2016-01-04",
-        "last": "2026-12-08",
-        "count": 2733
+        "last": "2026-12-09",
+        "count": 2734
       },
       "envelope": true
     },
@@ -62,18 +62,18 @@
     },
     {
       "source": "FRED",
-      "generated_at": "2026-12-10T10:02:37Z",
+      "generated_at": "2026-12-11T11:12:43Z",
       "coverage": {
         "first": "2016-01-01",
-        "last": "2026-12-08",
-        "count": 3995
+        "last": "2026-12-09",
+        "count": 3996
       },
       "envelope": true
     }
   ],
   "warnings": [],
   "info": [
-    "ust_coverage=2016-01-04..2026-12-08 count=2733",
+    "ust_coverage=2016-01-04..2026-12-09 count=2734",
     "fed_coverage=2016-01-01..2026-12-09 count=3996",
     "date_alignment=outer_join",
     "missing_values=null"
@@ -16477,6 +16477,12 @@
         "dgs2": 4.83,
         "dgs10": 5.01,
         "dgs30": 5.38
+      },
+      {
+        "date": "2026-12-09",
+        "dgs2": 4.78,
+        "dgs10": 4.92,
+        "dgs30": 5.31
       }
     ],
     "fed": [
@@ -40454,7 +40460,7 @@
         "date": "2026-12-09",
         "target_upper": 4.0,
         "target_lower": 3.75,
-        "dff": null
+        "dff": 3.89
       }
     ]
   }
