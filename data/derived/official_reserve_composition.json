@@ -2,7 +2,7 @@
   "schema_version": 0,
   "source": "derived_official_reserve_composition",
   "freq": "quarterly",
-  "generated_at": "2026-12-14T09:43:26Z",
+  "generated_at": "2026-12-15T15:49:53Z",
   "date_field": "period",
   "coverage": {
     "first": "2000-Q4",
@@ -22,7 +22,7 @@
     },
     {
       "source": "FRED",
-      "generated_at": "2026-12-14T09:43:24Z",
+      "generated_at": "2026-12-15T15:49:51Z",
       "coverage": {
         "first": "2000-01-01",
         "last": "2026-09-01",

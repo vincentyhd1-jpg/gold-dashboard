@@ -2,12 +2,12 @@
   "schema_version": 0,
   "source": "treasury_fiscal_data_debt_to_penny",
   "freq": "daily",
-  "generated_at": "2026-12-12T11:33:37Z",
+  "generated_at": "2026-12-15T15:49:43Z",
   "date_field": "date",
   "coverage": {
     "first": "1993-04-01",
-    "last": "2026-12-10",
-    "count": 8452
+    "last": "2026-12-11",
+    "count": 8453
   },
   "derived_from": [],
   "warnings": [],
@@ -18,9 +18,9 @@
     "units_normalized=source_usd_divided_by_1e9",
     "identity=total_bn==public_bn+intragov_bn source_rounding_tolerance_usd=0.10",
     "source_frequency=daily_business_days_no_fill",
-    "total_coverage=1993-04-01..2026-12-10 count=8452",
-    "public_coverage=1997-09-30..2026-12-10 count=5494",
-    "intragov_coverage=1997-09-30..2026-12-10 count=5494"
+    "total_coverage=1993-04-01..2026-12-11 count=8453",
+    "public_coverage=1997-09-30..2026-12-11 count=5495",
+    "intragov_coverage=1997-09-30..2026-12-11 count=5495"
   ],
   "data": [
     {
@@ -50734,6 +50734,12 @@
       "total_bn": 40806.76558744626,
       "public_bn": 33040.95829093996,
       "intragov_bn": 7765.8072965063
+    },
+    {
+      "date": "2026-12-11",
+      "total_bn": 40808.01819297259,
+      "public_bn": 33041.15439021856,
+      "intragov_bn": 7766.86380275403
     }
   ]
 }
