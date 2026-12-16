@@ -2,7 +2,7 @@
   "schema_version": 0,
   "source": "derived_official_reserve_composition",
   "freq": "quarterly",
-  "generated_at": "2026-12-15T15:49:53Z",
+  "generated_at": "2026-12-16T09:38:52Z",
   "date_field": "period",
   "coverage": {
     "first": "2000-Q4",
@@ -22,11 +22,11 @@
     },
     {
       "source": "FRED",
-      "generated_at": "2026-12-15T15:49:51Z",
+      "generated_at": "2026-12-16T09:38:51Z",
       "coverage": {
         "first": "2000-01-01",
-        "last": "2026-09-01",
-        "count": 321
+        "last": "2026-10-01",
+        "count": 322
       },
       "envelope": true
     }
@@ -12470,7 +12470,7 @@
         "period": "2024-Q4",
         "official_gold_value_usd": 2695237420000,
         "official_gold_share_pct": 17.954931384342377,
-        "foreign_official_ust_value_usd": 3792493000000,
+        "foreign_official_ust_value_usd": 3777591000000,
         "total_official_reserve_assets_usd": 15011126260000,
         "official_gold_tonnes": 32130.12,
         "matched_reporting_entities_count": 106,
@@ -13047,7 +13047,7 @@
         "period": "2026-Q1",
         "official_gold_value_usd": 4404791340000,
         "official_gold_share_pct": 26.21225925555679,
-        "foreign_official_ust_value_usd": 3903046000000,
+        "foreign_official_ust_value_usd": 3904352000000,
         "total_official_reserve_assets_usd": 16804317770000,
         "official_gold_tonnes": 29744.8,
         "matched_reporting_entities_count": 93,
@@ -13153,7 +13153,7 @@
         "period": "2026-Q2",
         "official_gold_value_usd": 3847980720000,
         "official_gold_share_pct": 23.698270686891338,
-        "foreign_official_ust_value_usd": 3778147000000,
+        "foreign_official_ust_value_usd": 3779524000000,
         "total_official_reserve_assets_usd": 16237390360000,
         "official_gold_tonnes": 29737.46,
         "matched_reporting_entities_count": 91,
