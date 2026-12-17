@@ -2,20 +2,20 @@
   "schema_version": 0,
   "source": "gold_price",
   "freq": "weekly",
-  "generated_at": "2026-12-12T11:33:35Z",
+  "generated_at": "2026-12-17T01:58:08Z",
   "date_field": "date",
   "coverage": {
-    "first": "2025-12-16",
-    "last": "2026-12-08",
+    "first": "2025-12-23",
+    "last": "2026-12-14",
     "count": 52
   },
   "derived_from": [
     {
       "source": "cftc_cot",
-      "generated_at": "2026-12-12T11:33:34Z",
+      "generated_at": "2026-12-17T01:57:07Z",
       "coverage": {
-        "first": "2025-12-16",
-        "last": "2026-12-08",
+        "first": "2025-12-23",
+        "last": "2026-12-14",
         "count": 52
       },
       "envelope": true
@@ -24,13 +24,9 @@
   "warnings": [],
   "info": [
     "price_source=Yahoo Finance (GC=F)",
-    "fallback_after=1 次失败：Stooq (xauusd): Stooq returned non-CSV response: <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex,nofollow\"></head><body><noscript>T"
+    "fallback_after=1 次失败：Stooq (xauusd): <urlopen error timed out>"
   ],
   "data": [
-    {
-      "date": "2025-12-16",
-      "price": 4387.3
-    },
     {
       "date": "2025-12-23",
       "price": 4552.7
@@ -234,6 +230,10 @@
     {
       "date": "2026-12-08",
       "price": 3743.7
+    },
+    {
+      "date": "2026-12-14",
+      "price": 3685.1
     }
   ]
 }
