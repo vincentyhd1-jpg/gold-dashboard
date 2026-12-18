@@ -2,7 +2,7 @@
   "schema_version": 0,
   "source": "derived_macro_debt",
   "freq": "quarterly",
-  "generated_at": "2026-11-27T03:50:50Z",
+  "generated_at": "2026-12-18T01:03:02Z",
   "date_field": "date",
   "coverage": {
     "first": "1990-01-01",
@@ -12,41 +12,41 @@
   "derived_from": [
     {
       "source": "FRED",
-      "generated_at": "2026-10-02T01:07:04Z",
+      "generated_at": "2026-12-18T01:02:58Z",
       "coverage": {
         "first": "1990-01-01",
-        "last": "2026-04-01",
-        "count": 146
+        "last": "2026-07-01",
+        "count": 147
       },
       "envelope": true
     },
     {
       "source": "FRED",
-      "generated_at": "2026-10-10T01:20:31Z",
+      "generated_at": "2026-12-18T01:02:58Z",
       "coverage": {
         "first": "1990-01-01",
-        "last": "2026-04-01",
-        "count": 146
+        "last": "2026-07-01",
+        "count": 147
       },
       "envelope": true
     },
     {
       "source": "FRED",
-      "generated_at": "2026-10-10T01:20:32Z",
+      "generated_at": "2026-12-18T01:02:59Z",
       "coverage": {
         "first": "1990-01-01",
-        "last": "2026-04-01",
-        "count": 146
+        "last": "2026-07-01",
+        "count": 147
       },
       "envelope": true
     },
     {
       "source": "FRED",
-      "generated_at": "2026-10-03T00:46:57Z",
+      "generated_at": "2026-12-18T01:02:59Z",
       "coverage": {
         "first": "1990-01-01",
-        "last": "2026-01-01",
-        "count": 145
+        "last": "2026-04-01",
+        "count": 146
       },
       "envelope": true
     },
@@ -67,9 +67,9 @@
   "info": [
     "units_source=FRED metadata: GFDEBTN/FYGFDPUN/FDHBATN=Millions of Dollars, FDHBFIN/GDP=Billions of Dollars",
     "units_normalized=millions_divided_by_1000",
-    "debt_coverage=1990-01-01..2026-04-01 count=146",
-    "stack_coverage=1990-01-01..2026-01-01 count=142",
-    "ratio_coverage=1990-01-01..2026-04-01 count=146",
+    "debt_coverage=1990-01-01..2026-07-01 count=147",
+    "stack_coverage=1990-01-01..2026-04-01 count=143",
+    "ratio_coverage=1990-01-01..2026-07-01 count=147",
     "date_alignment=outer_join",
     "ratio=debt_bn/gdp_bn*100 same_quarter",
     "gdp_basis=SAAR_raw_not_divided_by_4",
@@ -1754,8 +1754,8 @@
         "total_bn": 36218.605,
         "public_bn": 28859.125,
         "intragov_bn": 7359.48,
-        "domestic_public_bn": 20239.825,
-        "foreign_bn": 8619.3,
+        "domestic_public_bn": 20238.325,
+        "foreign_bn": 8620.8,
         "gdp_bn": 29929.552,
         "debt_gdp_pct": 121.01285378411279,
         "public_gdp_pct": 96.42351145115704
@@ -1814,8 +1814,8 @@
         "total_bn": 39065.421,
         "public_bn": 31454.810955549758,
         "intragov_bn": 7610.61004445024,
-        "domestic_public_bn": 22099.810955549758,
-        "foreign_bn": 9355.0,
+        "domestic_public_bn": 22102.410955549756,
+        "foreign_bn": 9352.4,
         "gdp_bn": 31906.274,
         "debt_gdp_pct": 122.43805403288394,
         "public_gdp_pct": 98.58503363805424
@@ -1825,9 +1825,9 @@
         "quarter": "2026-Q2",
         "total_bn": 39462.398,
         "public_bn": 31705.5383534684,
-        "intragov_bn": null,
-        "domestic_public_bn": null,
-        "foreign_bn": null,
+        "intragov_bn": 7756.8596465315995,
+        "domestic_public_bn": 22407.0383534684,
+        "foreign_bn": 9298.5,
         "gdp_bn": 32563.03,
         "debt_gdp_pct": 121.1877334510947,
         "public_gdp_pct": 97.36667120187649
@@ -1835,22 +1835,22 @@
       {
         "date": "2026-07-01",
         "quarter": "2026-Q3",
-        "total_bn": null,
-        "public_bn": null,
+        "total_bn": 40171.825,
+        "public_bn": 32446.07568780011,
         "intragov_bn": null,
         "domestic_public_bn": null,
         "foreign_bn": null,
         "gdp_bn": 33056.203,
-        "debt_gdp_pct": null,
-        "public_gdp_pct": null
+        "debt_gdp_pct": 121.52582981173003,
+        "public_gdp_pct": 98.15427285402411
       }
     ],
     "meta": {
       "units": "billions_usd",
-      "stack_last": "2026-01-01",
-      "total_last": "2026-04-01",
-      "ratio_last": "2026-04-01",
-      "foreign_last": "2026-01-01",
+      "stack_last": "2026-04-01",
+      "total_last": "2026-07-01",
+      "ratio_last": "2026-07-01",
+      "foreign_last": "2026-04-01",
       "gdp_last": "2026-07-01",
       "foreign_lag_quarters": 1,
       "identity_max_abs_rel": 0.011416160030132688,
