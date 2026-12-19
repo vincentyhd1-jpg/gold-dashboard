@@ -2,7 +2,7 @@
   "schema_version": 0,
   "source": "derived_fiscal_sustainability",
   "freq": "quarterly",
-  "generated_at": "2026-12-18T01:03:02Z",
+  "generated_at": "2026-12-19T00:56:01Z",
   "date_field": "date",
   "coverage": {
     "first": "2016-01-01",
@@ -22,17 +22,17 @@
     },
     {
       "source": "treasury_fiscal_data_debt_to_penny",
-      "generated_at": "2026-12-18T01:02:51Z",
+      "generated_at": "2026-12-19T00:55:55Z",
       "coverage": {
         "first": "1993-04-01",
-        "last": "2026-12-16",
-        "count": 8456
+        "last": "2026-12-17",
+        "count": 8457
       },
       "envelope": true
     },
     {
       "source": "derived_macro_debt",
-      "generated_at": "2026-12-18T01:03:02Z",
+      "generated_at": "2026-12-19T00:56:01Z",
       "coverage": {
         "first": "1990-01-01",
         "last": "2026-07-01",
@@ -1285,7 +1285,7 @@
     },
     "meta": {
       "mts_as_of": "2026-11-30",
-      "daily_public_debt_as_of": "2026-12-16",
+      "daily_public_debt_as_of": "2026-12-17",
       "gdp_as_of": "2026-07-01",
       "public_debt_gdp_as_of": "2026-07-01",
       "complete_through": "2026-Q3",
@@ -1297,8 +1297,8 @@
         },
         "daily_debt": {
           "first": "1993-04-01",
-          "last": "2026-12-16",
-          "count": 8456
+          "last": "2026-12-17",
+          "count": 8457
         },
         "macro_debt": {
           "first": "1990-01-01",
