@@ -2,31 +2,31 @@
   "schema_version": 0,
   "source": "derived_global_gold_value_vs_us_debt",
   "freq": "weekly",
-  "generated_at": "2026-12-19T20:59:56Z",
+  "generated_at": "2026-12-24T02:00:43Z",
   "date_field": "date",
   "coverage": {
-    "first": "2025-12-30",
-    "last": "2026-12-16",
+    "first": "2026-01-06",
+    "last": "2026-12-21",
     "count": 52
   },
   "derived_from": [
     {
       "source": "gold_price",
-      "generated_at": "2026-12-19T20:59:50Z",
+      "generated_at": "2026-12-24T01:59:58Z",
       "coverage": {
-        "first": "2025-12-30",
-        "last": "2026-12-16",
+        "first": "2026-01-06",
+        "last": "2026-12-21",
         "count": 52
       },
       "envelope": true
     },
     {
       "source": "treasury_fiscal_data_debt_to_penny",
-      "generated_at": "2026-12-19T00:55:55Z",
+      "generated_at": "2026-12-24T02:00:01Z",
       "coverage": {
         "first": "1993-04-01",
-        "last": "2026-12-17",
-        "count": 8457
+        "last": "2026-12-22",
+        "count": 8460
       },
       "envelope": true
     }
@@ -42,12 +42,6 @@
   ],
   "data": {
     "observations": [
-      {
-        "date": "2025-12-30",
-        "gold_price_usd_oz": 4329.6,
-        "global_gold_value_usd_tn": 30.721411826217444,
-        "us_total_public_debt_usd_tn": 38.37215371762109
-      },
       {
         "date": "2026-01-06",
         "gold_price_usd_oz": 4500.9,
@@ -350,9 +344,15 @@
       },
       {
         "date": "2026-12-16",
-        "gold_price_usd_oz": 3677.9,
-        "global_gold_value_usd_tn": 26.097163838609838,
+        "gold_price_usd_oz": null,
+        "global_gold_value_usd_tn": null,
         "us_total_public_debt_usd_tn": 40.86372542829545
+      },
+      {
+        "date": "2026-12-21",
+        "gold_price_usd_oz": 3638.4,
+        "global_gold_value_usd_tn": 25.816884882785835,
+        "us_total_public_debt_usd_tn": 40.866811799353385
       }
     ],
     "methodology": {

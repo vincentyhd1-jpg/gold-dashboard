@@ -2,7 +2,7 @@
   "schema_version": 0,
   "source": "derived_macro_debt",
   "freq": "quarterly",
-  "generated_at": "2026-12-19T00:56:01Z",
+  "generated_at": "2026-12-24T02:00:42Z",
   "date_field": "date",
   "coverage": {
     "first": "1990-01-01",
@@ -52,7 +52,7 @@
     },
     {
       "source": "FRED",
-      "generated_at": "2026-11-27T03:50:47Z",
+      "generated_at": "2026-12-24T02:00:40Z",
       "coverage": {
         "first": "1990-01-01",
         "last": "2026-07-01",
@@ -1840,9 +1840,9 @@
         "intragov_bn": null,
         "domestic_public_bn": null,
         "foreign_bn": null,
-        "gdp_bn": 33056.203,
-        "debt_gdp_pct": 121.52582981173003,
-        "public_gdp_pct": 98.15427285402411
+        "gdp_bn": 33067.806,
+        "debt_gdp_pct": 121.48318821030945,
+        "public_gdp_pct": 98.11983198341042
       }
     ],
     "meta": {
