@@ -2,18 +2,18 @@
   "schema_version": 0,
   "source": "cme_section62",
   "freq": "daily",
-  "generated_at": "2026-12-30T02:18:06Z",
+  "generated_at": "2026-12-31T01:59:48Z",
   "date_field": "date",
   "coverage": {
     "first": "2026-06-26",
-    "last": "2026-12-28",
-    "count": 126
+    "last": "2026-12-29",
+    "count": 127
   },
   "derived_from": [],
   "warnings": [],
   "info": [
     "CME Daily Bulletin Section 62 (Metals Futures Products): https://www.cmegroup.com/daily_bulletin/current/Section62_Metals_Futures_Products.pdf",
-    "Section 62 首页文本片段（前 500 字节，纯观测）：62 METAL FUTURES PRODUCTS 62\nSide 01 Side 01\n2026 DAILY INFORMATION BULLETIN - http://www.cmegroup.com/dailybulletin\nCME Group, Inc.\n20 South Wacker Drive, Chicago, Illinois 60606-7499.\nCustomer Service: (312) 930-1000\nFINAL\nPG62 BULLETIN # 249@ METAL FUTURES PRODUCTS Mon, Dec 28, 2026 PG62\nTHE CME GROUP DAILY BULLETIN ONLY DISPLAYS THOSE PRODUCTS/CONTRACT MONTHS THAT HAVE VOLUME AND/OR OPEN INTEREST. VOLUME INCLUDES GLOBEX (ELECTRONIC) AND\nPRIVATELY NEGOTIATED TRANSACTIONS (PNT) THAT INCLUDE CM"
+    "Section 62 首页文本片段（前 500 字节，纯观测）：62 METAL FUTURES PRODUCTS 62\nSide 01 Side 01\n2026 DAILY INFORMATION BULLETIN - http://www.cmegroup.com/dailybulletin\nCME Group, Inc.\n20 South Wacker Drive, Chicago, Illinois 60606-7499.\nCustomer Service: (312) 930-1000\nFINAL\nPG62 BULLETIN # 250@ METAL FUTURES PRODUCTS Tue, Dec 29, 2026 PG62\nTHE CME GROUP DAILY BULLETIN ONLY DISPLAYS THOSE PRODUCTS/CONTRACT MONTHS THAT HAVE VOLUME AND/OR OPEN INTEREST. VOLUME INCLUDES GLOBEX (ELECTRONIC) AND\nPRIVATELY NEGOTIATED TRANSACTIONS (PNT) THAT INCLUDE CM"
   ],
   "data": [
     {
@@ -20520,6 +20520,161 @@
         {
           "month": "DEC29",
           "settle": 4124.7,
+          "oi": 58,
+          "oi_chg": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "months": [
+        {
+          "month": "DEC26",
+          "settle": 3549.4,
+          "oi": 76,
+          "oi_chg": 0
+        },
+        {
+          "month": "JAN27",
+          "settle": 3551.3,
+          "oi": 1508,
+          "oi_chg": -121
+        },
+        {
+          "month": "FEB27",
+          "settle": 3564.2,
+          "oi": 264770,
+          "oi_chg": 2882
+        },
+        {
+          "month": "MAR27",
+          "settle": 3578.0,
+          "oi": 1220,
+          "oi_chg": -22
+        },
+        {
+          "month": "APR27",
+          "settle": 3593.4,
+          "oi": 43326,
+          "oi_chg": 94
+        },
+        {
+          "month": "MAY27",
+          "settle": 3609.8,
+          "oi": 137,
+          "oi_chg": 2
+        },
+        {
+          "month": "JUN27",
+          "settle": 3624.9,
+          "oi": 37140,
+          "oi_chg": 232
+        },
+        {
+          "month": "JUL27",
+          "settle": 3640.9,
+          "oi": 78,
+          "oi_chg": 8
+        },
+        {
+          "month": "AUG27",
+          "settle": 3657.3,
+          "oi": 6891,
+          "oi_chg": 61
+        },
+        {
+          "month": "SEP27",
+          "settle": 3673.3,
+          "oi": 14,
+          "oi_chg": 0
+        },
+        {
+          "month": "OCT27",
+          "settle": 3689.0,
+          "oi": 2474,
+          "oi_chg": 43
+        },
+        {
+          "month": "NOV27",
+          "settle": 3705.4,
+          "oi": 16,
+          "oi_chg": 2
+        },
+        {
+          "month": "DEC27",
+          "settle": 3721.6,
+          "oi": 5164,
+          "oi_chg": 83
+        },
+        {
+          "month": "JAN28",
+          "settle": 3737.9,
+          "oi": 37,
+          "oi_chg": 7
+        },
+        {
+          "month": "FEB28",
+          "settle": 3753.7,
+          "oi": 2091,
+          "oi_chg": -4
+        },
+        {
+          "month": "MAR28",
+          "settle": 3769.5,
+          "oi": 12,
+          "oi_chg": 5
+        },
+        {
+          "month": "APR28",
+          "settle": 3785.3,
+          "oi": 2242,
+          "oi_chg": 11
+        },
+        {
+          "month": "MAY28",
+          "settle": 3800.2,
+          "oi": 9,
+          "oi_chg": 0
+        },
+        {
+          "month": "JUN28",
+          "settle": 3814.7,
+          "oi": 4134,
+          "oi_chg": 0
+        },
+        {
+          "month": "JUL28",
+          "settle": 3829.8,
+          "oi": 5,
+          "oi_chg": 0
+        },
+        {
+          "month": "AUG28",
+          "settle": 3844.9,
+          "oi": 415,
+          "oi_chg": 2
+        },
+        {
+          "month": "OCT28",
+          "settle": 3874.7,
+          "oi": 411,
+          "oi_chg": -8
+        },
+        {
+          "month": "DEC28",
+          "settle": 3904.5,
+          "oi": 1181,
+          "oi_chg": 0
+        },
+        {
+          "month": "JUN29",
+          "settle": 3993.3,
+          "oi": 43,
+          "oi_chg": 0
+        },
+        {
+          "month": "DEC29",
+          "settle": 4081.9,
           "oi": 58,
           "oi_chg": 0
         }

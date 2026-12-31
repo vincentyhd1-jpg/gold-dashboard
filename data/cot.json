@@ -2,11 +2,11 @@
   "schema_version": 0,
   "source": "cftc_cot",
   "freq": "weekly",
-  "generated_at": "2026-12-24T01:59:58Z",
+  "generated_at": "2026-12-31T01:59:46Z",
   "date_field": "date",
   "coverage": {
-    "first": "2026-01-06",
-    "last": "2026-12-21",
+    "first": "2026-01-13",
+    "last": "2026-12-28",
     "count": 52
   },
   "derived_from": [],
@@ -14,24 +14,16 @@
   "info": [],
   "data": {
     "latest": {
-      "date": "2026-12-21",
-      "mf_net": 105651,
-      "comm_net": -192197,
-      "open_interest": 370718,
-      "mf_net_chg": -1259,
-      "comm_net_chg": -1822,
-      "mf_index": 29,
-      "comm_index": 84
+      "date": "2026-12-28",
+      "mf_net": 104473,
+      "comm_net": -189985,
+      "open_interest": 370175,
+      "mf_net_chg": -1178,
+      "comm_net_chg": 2212,
+      "mf_index": 27,
+      "comm_index": 85
     },
     "weekly": [
-      {
-        "date": "2026-01-06",
-        "mf_net": 123213,
-        "comm_net": -272035,
-        "open_interest": 488116,
-        "mf_index": 61,
-        "comm_index": 20
-      },
       {
         "date": "2026-01-13",
         "mf_net": 134745,
@@ -439,6 +431,14 @@
         "open_interest": 370718,
         "mf_index": 29,
         "comm_index": 84
+      },
+      {
+        "date": "2026-12-28",
+        "mf_net": 104473,
+        "comm_net": -189985,
+        "open_interest": 370175,
+        "mf_index": 27,
+        "comm_index": 85
       }
     ]
   }

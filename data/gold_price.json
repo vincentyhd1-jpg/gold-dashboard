@@ -2,20 +2,20 @@
   "schema_version": 0,
   "source": "gold_price",
   "freq": "weekly",
-  "generated_at": "2026-12-25T01:56:55Z",
+  "generated_at": "2026-12-31T01:59:47Z",
   "date_field": "date",
   "coverage": {
-    "first": "2026-01-06",
-    "last": "2026-12-21",
+    "first": "2026-01-13",
+    "last": "2026-12-28",
     "count": 52
   },
   "derived_from": [
     {
       "source": "cftc_cot",
-      "generated_at": "2026-12-24T01:59:58Z",
+      "generated_at": "2026-12-31T01:59:46Z",
       "coverage": {
-        "first": "2026-01-06",
-        "last": "2026-12-21",
+        "first": "2026-01-13",
+        "last": "2026-12-28",
         "count": 52
       },
       "envelope": true
@@ -27,10 +27,6 @@
     "fallback_after=1 次失败：Stooq (xauusd): Stooq returned non-CSV response: <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex,nofollow\"></head><body><noscript>T"
   ],
   "data": [
-    {
-      "date": "2026-01-06",
-      "price": 4500.9
-    },
     {
       "date": "2026-01-13",
       "price": 4595.4
@@ -234,6 +230,10 @@
     {
       "date": "2026-12-21",
       "price": 3646.7
+    },
+    {
+      "date": "2026-12-28",
+      "price": 3521.6
     }
   ]
 }
