@@ -2,7 +2,7 @@
   "schema_version": 0,
   "source": "gold_price",
   "freq": "weekly",
-  "generated_at": "2026-12-31T01:59:47Z",
+  "generated_at": "2027-01-01T02:15:40Z",
   "date_field": "date",
   "coverage": {
     "first": "2026-01-13",
@@ -233,7 +233,7 @@
     },
     {
       "date": "2026-12-28",
-      "price": 3521.6
+      "price": 3588.9
     }
   ]
 }
