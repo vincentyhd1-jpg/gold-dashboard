@@ -2,7 +2,7 @@
   "schema_version": 0,
   "source": "derived_global_gold_value_vs_us_debt",
   "freq": "weekly",
-  "generated_at": "2027-01-01T02:15:50Z",
+  "generated_at": "2027-01-02T02:17:30Z",
   "date_field": "date",
   "coverage": {
     "first": "2026-01-13",
@@ -12,7 +12,7 @@
   "derived_from": [
     {
       "source": "gold_price",
-      "generated_at": "2027-01-01T02:15:40Z",
+      "generated_at": "2027-01-02T02:17:21Z",
       "coverage": {
         "first": "2026-01-13",
         "last": "2026-12-28",
@@ -44,308 +44,308 @@
     "observations": [
       {
         "date": "2026-01-13",
-        "gold_price_usd_oz": 4595.4,
-        "global_gold_value_usd_tn": 32.60744085047109,
+        "gold_price_usd_oz": 4765.8,
+        "global_gold_value_usd_tn": 33.816542978886524,
         "us_total_public_debt_usd_tn": 38.43385275368003
       },
       {
         "date": "2026-01-20",
-        "gold_price_usd_oz": 4979.7,
-        "global_gold_value_usd_tn": 35.334306742196745,
+        "gold_price_usd_oz": 5082.6,
+        "global_gold_value_usd_tn": 36.06445116129268,
         "us_total_public_debt_usd_tn": 38.48470510239533
       },
       {
         "date": "2026-01-27",
-        "gold_price_usd_oz": 4745.1,
-        "global_gold_value_usd_tn": 33.66966261469521,
+        "gold_price_usd_oz": 4935.0,
+        "global_gold_value_usd_tn": 35.01713030358072,
         "us_total_public_debt_usd_tn": 38.5671142076557
       },
       {
         "date": "2026-02-03",
-        "gold_price_usd_oz": 4979.8,
-        "global_gold_value_usd_tn": 35.33501630917351,
+        "gold_price_usd_oz": 5031.0,
+        "global_gold_value_usd_tn": 35.698314601279556,
         "us_total_public_debt_usd_tn": 38.5642780202146
       },
       {
         "date": "2026-02-10",
-        "gold_price_usd_oz": 5046.3,
-        "global_gold_value_usd_tn": 35.806878348725306,
+        "gold_price_usd_oz": 4905.9,
+        "global_gold_value_usd_tn": 34.810646313340754,
         "us_total_public_debt_usd_tn": 38.64572976496798
       },
       {
         "date": "2026-02-17",
-        "gold_price_usd_oz": 5080.9,
-        "global_gold_value_usd_tn": 36.05238852268759,
+        "gold_price_usd_oz": 5176.3,
+        "global_gold_value_usd_tn": 36.729315418525815,
         "us_total_public_debt_usd_tn": 38.72032782235087
       },
       {
         "date": "2026-02-24",
-        "gold_price_usd_oz": 5247.9,
-        "global_gold_value_usd_tn": 37.23736537389286,
+        "gold_price_usd_oz": 5123.7,
+        "global_gold_value_usd_tn": 36.35608318874499,
         "us_total_public_debt_usd_tn": 38.787781432126216
       },
       {
         "date": "2026-03-03",
-        "gold_price_usd_oz": 5158.7,
-        "global_gold_value_usd_tn": 36.60443163061436,
+        "gold_price_usd_oz": 5242.1,
+        "global_gold_value_usd_tn": 37.19621048924023,
         "us_total_public_debt_usd_tn": 38.85335239988018
       },
       {
         "date": "2026-03-10",
-        "gold_price_usd_oz": 5061.7,
-        "global_gold_value_usd_tn": 35.91615166314783,
+        "gold_price_usd_oz": 5008.2,
+        "global_gold_value_usd_tn": 35.53653333057608,
         "us_total_public_debt_usd_tn": 38.91886205767691
       },
       {
         "date": "2026-03-17",
-        "gold_price_usd_oz": 4574.9,
-        "global_gold_value_usd_tn": 32.461979620233315,
+        "gold_price_usd_oz": 4402.0,
+        "global_gold_value_usd_tn": 31.235138317398647,
         "us_total_public_debt_usd_tn": 39.01676291024514
       },
       {
         "date": "2026-03-24",
-        "gold_price_usd_oz": 4492.5,
-        "global_gold_value_usd_tn": 31.877296431375157,
+        "gold_price_usd_oz": 4647.6,
+        "global_gold_value_usd_tn": 32.97783481234484,
         "us_total_public_debt_usd_tn": 38.99985570042449
       },
       {
         "date": "2026-03-31",
-        "gold_price_usd_oz": 4679.7,
-        "global_gold_value_usd_tn": 33.20560581188788,
+        "gold_price_usd_oz": 4684.7,
+        "global_gold_value_usd_tn": 33.241084160726366,
         "us_total_public_debt_usd_tn": 39.06542139364082
       },
       {
         "date": "2026-04-07",
-        "gold_price_usd_oz": 4787.4,
-        "global_gold_value_usd_tn": 33.969809445868755,
+        "gold_price_usd_oz": 4850.1,
+        "global_gold_value_usd_tn": 34.414707940303316,
         "us_total_public_debt_usd_tn": 38.969941867504026
       },
       {
         "date": "2026-04-14",
-        "gold_price_usd_oz": 4879.6,
-        "global_gold_value_usd_tn": 34.624030198450356,
+        "gold_price_usd_oz": 4719.6,
+        "global_gold_value_usd_tn": 33.48872303561896,
         "us_total_public_debt_usd_tn": 38.93340410046329
       },
       {
         "date": "2026-04-21",
-        "gold_price_usd_oz": 4740.9,
-        "global_gold_value_usd_tn": 33.639860801670885,
+        "gold_price_usd_oz": 4608.4,
+        "global_gold_value_usd_tn": 32.69968455745114,
         "us_total_public_debt_usd_tn": 38.97926104149082
       },
       {
         "date": "2026-04-28",
-        "gold_price_usd_oz": 4644.5,
-        "global_gold_value_usd_tn": 32.95583823606498,
+        "gold_price_usd_oz": 4568.5,
+        "global_gold_value_usd_tn": 32.41656733372007,
         "us_total_public_debt_usd_tn": 38.951791901141796
       },
       {
         "date": "2026-05-05",
-        "gold_price_usd_oz": 4730.7,
-        "global_gold_value_usd_tn": 33.56748497004039,
+        "gold_price_usd_oz": 4686.7,
+        "global_gold_value_usd_tn": 33.25527550026175,
         "us_total_public_debt_usd_tn": 38.9106195502781
       },
       {
         "date": "2026-05-12",
-        "gold_price_usd_oz": 4561.9,
-        "global_gold_value_usd_tn": 32.36973591325327,
+        "gold_price_usd_oz": 4511.2,
+        "global_gold_value_usd_tn": 32.00998545603107,
         "us_total_public_debt_usd_tn": 38.96829505980535
       },
       {
         "date": "2026-05-19",
-        "gold_price_usd_oz": 4523.2,
-        "global_gold_value_usd_tn": 32.095133493243424,
+        "gold_price_usd_oz": 4502.3,
+        "global_gold_value_usd_tn": 31.94683399509858,
         "us_total_public_debt_usd_tn": 39.07075262699413
       },
       {
         "date": "2026-05-26",
-        "gold_price_usd_oz": 4593.0,
-        "global_gold_value_usd_tn": 32.59041124302862,
+        "gold_price_usd_oz": 4519.9,
+        "global_gold_value_usd_tn": 32.07171778301003,
         "us_total_public_debt_usd_tn": 39.17115494666759
       },
       {
         "date": "2026-06-02",
-        "gold_price_usd_oz": 4365.3,
-        "global_gold_value_usd_tn": 30.9747272369242,
+        "gold_price_usd_oz": 4286.4,
+        "global_gold_value_usd_tn": 30.414878892252965,
         "us_total_public_debt_usd_tn": 39.2219845862853
       },
       {
         "date": "2026-06-09",
-        "gold_price_usd_oz": 4238.8,
-        "global_gold_value_usd_tn": 30.07712501131063,
+        "gold_price_usd_oz": 4354.4,
+        "global_gold_value_usd_tn": 30.89738443645631,
         "us_total_public_debt_usd_tn": 39.24172284879866
       },
       {
         "date": "2026-06-16",
-        "gold_price_usd_oz": 4172.9,
-        "global_gold_value_usd_tn": 29.60952037361945,
+        "gold_price_usd_oz": 4149.4,
+        "global_gold_value_usd_tn": 29.442772134078584,
         "us_total_public_debt_usd_tn": 39.28986516756898
       },
       {
         "date": "2026-06-23",
-        "gold_price_usd_oz": 4096.3,
-        "global_gold_value_usd_tn": 29.065992069413923,
+        "gold_price_usd_oz": 4038.5,
+        "global_gold_value_usd_tn": 28.655862356841084,
         "us_total_public_debt_usd_tn": 39.32060787588932
       },
       {
         "date": "2026-06-30",
-        "gold_price_usd_oz": 4187.3,
-        "global_gold_value_usd_tn": 29.711698018274276,
+        "gold_price_usd_oz": 4157.4,
+        "global_gold_value_usd_tn": 29.499537492220156,
         "us_total_public_debt_usd_tn": 39.462398380774374
       },
       {
         "date": "2026-07-07",
-        "gold_price_usd_oz": 4113.7,
-        "global_gold_value_usd_tn": 29.189456723371837,
+        "gold_price_usd_oz": 4069.7,
+        "global_gold_value_usd_tn": 28.877247253593204,
         "us_total_public_debt_usd_tn": 39.414977491738775
       },
       {
         "date": "2026-07-14",
-        "gold_price_usd_oz": 4018.8,
-        "global_gold_value_usd_tn": 28.51607766241747,
+        "gold_price_usd_oz": 4076.4,
+        "global_gold_value_usd_tn": 28.92478824103677,
         "us_total_public_debt_usd_tn": 39.47015221859901
       },
       {
         "date": "2026-07-21",
-        "gold_price_usd_oz": 4070.8,
-        "global_gold_value_usd_tn": 28.88505249033767,
+        "gold_price_usd_oz": 4038.7,
+        "global_gold_value_usd_tn": 28.65728149079462,
         "us_total_public_debt_usd_tn": 39.660369665133466
       },
       {
         "date": "2026-07-28",
-        "gold_price_usd_oz": 4107.0,
-        "global_gold_value_usd_tn": 29.14191573592827,
+        "gold_price_usd_oz": 4152.6,
+        "global_gold_value_usd_tn": 29.46547827733522,
         "us_total_public_debt_usd_tn": 39.797152899275204
       },
       {
         "date": "2026-08-04",
-        "gold_price_usd_oz": 4399.7,
-        "global_gold_value_usd_tn": 31.218818276932947,
+        "gold_price_usd_oz": 4441.1,
+        "global_gold_value_usd_tn": 31.512579005315573,
         "us_total_public_debt_usd_tn": 39.82843539089155
       },
       {
         "date": "2026-08-11",
-        "gold_price_usd_oz": 4437.3,
-        "global_gold_value_usd_tn": 31.485615460198325,
+        "gold_price_usd_oz": 4420.6,
+        "global_gold_value_usd_tn": 31.3671177750778,
         "us_total_public_debt_usd_tn": 39.94192983207077
       },
       {
         "date": "2026-08-18",
-        "gold_price_usd_oz": 4680.6,
-        "global_gold_value_usd_tn": 33.21199191467881,
+        "gold_price_usd_oz": 4694.5,
+        "global_gold_value_usd_tn": 33.31062172444979,
         "us_total_public_debt_usd_tn": 40.04742576842022
       },
       {
         "date": "2026-08-25",
-        "gold_price_usd_oz": 4529.9,
-        "global_gold_value_usd_tn": 32.142674480686985,
+        "gold_price_usd_oz": 4396.4,
+        "global_gold_value_usd_tn": 31.195402566699546,
         "us_total_public_debt_usd_tn": 40.09886415502757
       },
       {
         "date": "2026-09-01",
-        "gold_price_usd_oz": 4476.6,
-        "global_gold_value_usd_tn": 31.76447528206879,
+        "gold_price_usd_oz": 4439.0,
+        "global_gold_value_usd_tn": 31.497678098803405,
         "us_total_public_debt_usd_tn": 40.1124645932063
       },
       {
         "date": "2026-09-08",
-        "gold_price_usd_oz": 4408.9,
-        "global_gold_value_usd_tn": 31.28409843879575,
+        "gold_price_usd_oz": 4332.8,
+        "global_gold_value_usd_tn": 30.744117969474075,
         "us_total_public_debt_usd_tn": 40.08409078544635
       },
       {
         "date": "2026-09-15",
-        "gold_price_usd_oz": 4424.9,
-        "global_gold_value_usd_tn": 31.397629155078892,
+        "gold_price_usd_oz": 4376.4,
+        "global_gold_value_usd_tn": 31.053489171345625,
         "us_total_public_debt_usd_tn": 40.114445691166836
       },
       {
         "date": "2026-09-22",
-        "gold_price_usd_oz": 4321.2,
-        "global_gold_value_usd_tn": 30.661808200168796,
+        "gold_price_usd_oz": 4179.7,
+        "global_gold_value_usd_tn": 29.657770928039785,
         "us_total_public_debt_usd_tn": 40.09783402844207
       },
       {
         "date": "2026-09-29",
-        "gold_price_usd_oz": 4162.3,
-        "global_gold_value_usd_tn": 29.53430627408187,
+        "gold_price_usd_oz": 4187.1,
+        "global_gold_value_usd_tn": 29.71027888432074,
         "us_total_public_debt_usd_tn": 40.09695463356668
       },
       {
         "date": "2026-10-06",
-        "gold_price_usd_oz": 4216.3,
-        "global_gold_value_usd_tn": 29.917472441537466,
+        "gold_price_usd_oz": 4177.3,
+        "global_gold_value_usd_tn": 29.640741320597318,
         "us_total_public_debt_usd_tn": 40.27302457921917
       },
       {
         "date": "2026-10-13",
-        "gold_price_usd_oz": 4181.1,
-        "global_gold_value_usd_tn": 29.667704865714562,
+        "gold_price_usd_oz": 4142.6,
+        "global_gold_value_usd_tn": 29.394521579658257,
         "us_total_public_debt_usd_tn": 40.34387923803567
       },
       {
         "date": "2026-10-20",
-        "gold_price_usd_oz": 4007.9,
-        "global_gold_value_usd_tn": 28.438734861949577,
+        "gold_price_usd_oz": 4074.6,
+        "global_gold_value_usd_tn": 28.912016035454915,
         "us_total_public_debt_usd_tn": 40.43954601603908
       },
       {
         "date": "2026-10-27",
-        "gold_price_usd_oz": 3898.9,
-        "global_gold_value_usd_tn": 27.665306857270696,
+        "gold_price_usd_oz": 3940.4,
+        "global_gold_value_usd_tn": 27.959777152630085,
         "us_total_public_debt_usd_tn": 40.58227425484357
       },
       {
         "date": "2026-11-03",
-        "gold_price_usd_oz": 4074.9,
-        "global_gold_value_usd_tn": 28.91414473638522,
+        "gold_price_usd_oz": 4030.2,
+        "global_gold_value_usd_tn": 28.5969682977692,
         "us_total_public_debt_usd_tn": 40.54740357098482
       },
       {
         "date": "2026-11-10",
-        "gold_price_usd_oz": 3886.3,
-        "global_gold_value_usd_tn": 27.575901418197724,
+        "gold_price_usd_oz": 3864.2,
+        "global_gold_value_usd_tn": 27.41908711633163,
         "us_total_public_debt_usd_tn": 40.584130080272885
       },
       {
         "date": "2026-11-17",
-        "gold_price_usd_oz": 3515.4,
-        "global_gold_value_usd_tn": 24.9441175013592,
+        "gold_price_usd_oz": 3561.9,
+        "global_gold_value_usd_tn": 25.27406614555708,
         "us_total_public_debt_usd_tn": 40.71494631657334
       },
       {
         "date": "2026-11-24",
-        "gold_price_usd_oz": 3639.6,
-        "global_gold_value_usd_tn": 25.82539968650707,
+        "gold_price_usd_oz": 3627.7,
+        "global_gold_value_usd_tn": 25.740961216271483,
         "us_total_public_debt_usd_tn": 40.7933057047967
       },
       {
         "date": "2026-12-01",
-        "gold_price_usd_oz": 3783.3,
-        "global_gold_value_usd_tn": 26.845047432125014,
+        "gold_price_usd_oz": 3797.1,
+        "global_gold_value_usd_tn": 26.94296767491922,
         "us_total_public_debt_usd_tn": 40.849591170710376
       },
       {
         "date": "2026-12-08",
-        "gold_price_usd_oz": 3743.7,
-        "global_gold_value_usd_tn": 26.564058909324242,
+        "gold_price_usd_oz": 3738.1,
+        "global_gold_value_usd_tn": 26.524323158625144,
         "us_total_public_debt_usd_tn": 40.82650032954718
       },
       {
         "date": "2026-12-14",
-        "gold_price_usd_oz": 3677.9,
-        "global_gold_value_usd_tn": 26.097163838609838,
+        "gold_price_usd_oz": 3607.3,
+        "global_gold_value_usd_tn": 25.596209553010485,
         "us_total_public_debt_usd_tn": 40.81313871847376
       },
       {
         "date": "2026-12-16",
-        "gold_price_usd_oz": null,
-        "global_gold_value_usd_tn": null,
+        "gold_price_usd_oz": 3607.3,
+        "global_gold_value_usd_tn": 25.596209553010485,
         "us_total_public_debt_usd_tn": 40.86372542829545
       },
       {
         "date": "2026-12-21",
-        "gold_price_usd_oz": 3646.7,
-        "global_gold_value_usd_tn": 25.87577894185771,
+        "gold_price_usd_oz": 3564.2,
+        "global_gold_value_usd_tn": 25.290386186022776,
         "us_total_public_debt_usd_tn": 40.866811799353385
       },
       {
